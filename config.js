@@ -3,6 +3,6 @@
 //  These are the same two values from your .env file.
 // =====================================================
 window.MANHUNT_CONFIG = {
-  supabaseUrl: "https://xdpncsnh....supabase.co",
+  supabaseUrl: "https://xdpncsnhxxxxxxx.supabase.co",
   supabaseKey: "sb_publishable_....",
 };
